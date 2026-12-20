@@ -17,6 +17,7 @@ I write **[Demo to Prod](https://ahsanrehman.substack.com)** (`ahsanrehman.subst
 
 #### Start Reading — *Demo to Prod*
 - **Issue #1 (Live):** [A Newer Frontier Model Blocked a Customer's Card Without a "Yes"](https://ahsanrehman.substack.com/p/a-newer-frontier-model-blocked-a) — why prompt tweaks regressed (`25/30 → 24/30`) and the 15-line Python gate that hit `55/55`.
+- **Open-Source Pattern:** [before-tool-gate](https://github.com/ahsan-ventures/before-tool-gate) — zero-dependency Python implementation of the 15-line deterministic gate with drop-in adapters for OpenAI/Azure, AWS Strands, Google ADK, and LangGraph.
 - **Coming Next:** Adversarial RAG (why better chunking increased retired fee leaks) and *One Banking Agent, Four Clouds* (6 live models, AWS vs. Azure guardrails, and 4 atomic DB locks).
 
 #### Connect
