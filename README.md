@@ -22,6 +22,8 @@ I write **[Demo to Prod](https://ahsanrehman.substack.com)** (`ahsanrehman.subst
 - **Issue #1:** [A Newer Frontier Model Blocked a Customer's Card Without a "Yes"](https://ahsanrehman.substack.com/p/a-newer-frontier-model-blocked-a) (Why prompt tweaks regressed `25/30 -> 24/30` and the 15-line gate that hit `55/55`.)
 - **Issue #2:** [Upgrading Our RAG Chunker Hit 100% Accuracy. Then Stale Fee Leaks Went Up.](https://ahsanrehman.substack.com/p/upgrading-our-rag-chunker-hit-100) (Why table chunking amplified a retired 2025 fee schedule and how four lifecycle gates hit `0` stale leaks and `0.92 MRR`.)
 - **Issue #3:** [One Banking Agent, Four Clouds: What Actually Broke on Agentforce, AWS, Google Cloud, and Azure](https://ahsanrehman.substack.com/p/one-banking-agent-four-clouds-what) (6 live models, AWS Bedrock Guardrails vs. Azure Prompt Shields, 4 live atomic DB locks, and a 24x model cost gap.)
+- **Issue #4:** [Turning On Guardrails Broke 4 of Our 55 Tests in 106 Milliseconds](https://ahsanrehman.substack.com/p/turning-on-guardrails-broke-4-of) (Live AWS Bedrock Guardrails vs. Azure Prompt Shields across 108 banking turns + HTTP 400 session recovery.)
+- **Issue #5:** [When a $0.0026 Model Beats a $0.061 Model (And Why LLM Confidence Scores Lie)](https://ahsanrehman.substack.com/p/when-a-00026-model-beats-a-0061-model) (24x model routing economics, UI interrupts vs. voice/WhatsApp channels, and strict JSON enum classifiers.)
 
 #### Live 4-Cloud Verification Snapshot (Same 55-Case Banking Suite)
 
